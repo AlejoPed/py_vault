@@ -1,0 +1,39 @@
+# Obsidian — config local (no compartir entre máquinas)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/
+.trash/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+env/
+
+# Jupyter outputs (opcional — comenta si quieres versionar outputs)
+# *.ipynb  → se versiona porque contiene el código de práctica
+
+# Modelos / checkpoints grandes
+*.pth
+*.pt
+*.onnx
+*.bin
+resultados_*/
+modelo_*/
+checkpoints/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datos descargados (se pueden regenerar)
+~/.cache/
